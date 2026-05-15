@@ -1,0 +1,62 @@
+{
+  "name": "kolento-theme",
+  "displayName": "Kolento Theme",
+  "description": "Kolento Dark 暗色主题。打开自定义调色：按 Ctrl+Shift+P（macOS：Cmd+Shift+P）打开命令面板，输入「Kolento」或「打开色调自定义」，选择「Kolento Theme: 打开色调自定义」。在面板中为标题栏、活动栏、侧栏、标签栏、编辑区等选色并保存到 workbench.colorCustomizations（仅对本主题生效）。",
+  "icon": "media/icon.jpg",
+  "version": "0.0.4",
+  "publisher": "Kolento",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "kolento",
+    "kolento theme",
+    "kolento dark",
+    "theme",
+    "dark",
+    "dark theme",
+    "color theme",
+    "syntax",
+    "customizer",
+    "workbench",
+    "colors"
+  ],
+  "activationEvents": [
+    "onCommand:kolentoTheme.openCustomizer"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "themes": [
+      {
+        "id": "kolento-dark",
+        "label": "Kolento Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/kolento-dark.json"
+      }
+    ],
+    "commands": [
+      {
+        "command": "kolentoTheme.openCustomizer",
+        "title": "Kolento Theme: 打开色调自定义"
+      }
+    ]
+  },
+  "scripts": {
+    "lint": "eslint .",
+    "pretest": "npm run lint",
+    "test": "vscode-test",
+    "vsix": "vsce package --allow-missing-repository --skip-license"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.85.0",
+    "@types/mocha": "^10.0.10",
+    "@types/node": "22.x",
+    "eslint": "^9.39.3",
+    "@vscode/test-cli": "^0.0.12",
+    "@vscode/test-electron": "^2.5.2",
+    "@vscode/vsce": "^3.7.1"
+  }
+}
