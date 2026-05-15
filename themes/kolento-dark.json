@@ -12,6 +12,7 @@
     "menu.separatorBackground": "#3d424d",
     "menubar.selectionBackground": "#2f3540",
     "activityBar.background": "#1e2229",
+    "activityBar.activeBackground": "#2a2f38",
     "activityBar.foreground": "#aab2c0",
     "activityBar.inactiveForeground": "#5c6370",
     "activityBarBadge.background": "#528bff",

@@ -12,7 +12,7 @@
 
 ## 自定义配置图示
 
-![色调自定义界面](media/example.jpg)
+![色调自定义界面](https://raw.githubusercontent.com/kolento2024/KolentoTheme/master/media/example.jpg)
 
 ## 发布与本地打包
 

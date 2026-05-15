@@ -3,8 +3,12 @@
   "displayName": "Kolento Theme",
   "description": "Kolento Dark 暗色主题。打开自定义调色：按 Ctrl+Shift+P（macOS：Cmd+Shift+P）打开命令面板，输入「Kolento」或「打开色调自定义」，选择「Kolento Theme: 打开色调自定义」。在面板中为标题栏、活动栏、侧栏、标签栏、编辑区等选色并保存到 workbench.colorCustomizations（仅对本主题生效）。",
   "icon": "media/icon.jpg",
-  "version": "0.0.4",
+  "version": "0.0.5",
   "publisher": "Kolento",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kolento2024/KolentoTheme.git"
+  },
   "engines": {
     "vscode": "^1.85.0"
   },

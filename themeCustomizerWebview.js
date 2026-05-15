@@ -53,7 +53,7 @@ function buildCustomizerHtml(cspSource, nonce, initialColors) {
 </head>
 <body>
   <h1>Kolento Theme 色调</h1>
-  <p class="hint">仅作用于配色主题「Kolento Dark」。保存后写入用户设置中的 workbench.colorCustomizations。再次打开本面板：命令面板（Ctrl+Shift+P / Cmd+Shift+P）→「Kolento Theme: 打开色调自定义」。下表每行下方为该项对应的界面位置说明。</p>
+  <p class="hint">仅作用于配色主题「Kolento Dark」。界面色写入 workbench.colorCustomizations；代码语法色（注释、字符串等）写入 editor.tokenColorCustomizations，均带 [kolento-dark] 作用域。命令面板 →「Kolento Theme: 打开色调自定义」可再次打开。下表每行下方为该项说明。</p>
   <table><thead><tr><th>区域</th><th>色块</th><th>十六进制</th></tr></thead><tbody id="rows"></tbody></table>
   <div class="actions">
     <button type="button" id="save">保存到设置</button>
